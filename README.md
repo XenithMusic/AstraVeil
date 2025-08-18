@@ -9,6 +9,11 @@
 > [!IMPORTANT]
 >Since Apple has already came up with the "Liquid Glass" design for iOS 26/MacOS Tahoe, It is best for us to NOT call our design that, to prevent legal trouble in the future
 
+> [!IMPORTANT]
+>The Scrolling feature was inspired by Niri and similar WM's
+The Tiling feature was inspired by i3wm and hyprland + similar WM's
+>Please check out both of them and support them accordingly if you like the idea/feature set from them!
+
 ### Configuring
 
 ## `glass: ...;`
